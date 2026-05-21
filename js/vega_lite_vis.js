@@ -1,8 +1,8 @@
-var choropleth_map = "../charts/map1_choropleth.vg.json";
-var heatmap = "../charts/chart_heatmap.vg.json";
-var stacked_area = "../charts/chart_area_multiples.vg.json";
-var dumbbell = "../charts/chart_dumbbell.vg.json";
-var lollipop = "../charts/chart_lollipop.vg.json";
+var choropleth_map = "charts/map1_choropleth.vg.json";
+var heatmap = "charts/chart_heatmap.vg.json";
+var stacked_area = "charts/chart_area_multiples.vg.json";
+var dumbbell = "charts/chart_dumbbell.vg.json";
+var lollipop = "charts/chart_lollipop.vg.json";
 
 vegaEmbed("#choropleth_map", choropleth_map, {"actions": false})
   .then(function(result){})
